@@ -1,0 +1,15 @@
+IoT SMART CAMPUS COMPREHENSIVE REPORT
+==================================================
+Generated on: 2025-09-06 20:35:15
+
+1. Most occupied room: CSA
+2. Least occupied room: CUL_1&2
+3. Highest temperature: 35C
+4. Lowest temperature: 20C
+5. Average temperature: 27.2C
+
+AIR QUALITY ANALYSIS:
+6. Highest CO2 level: 2578ppm
+7. Average CO2 level: 1436.7ppm
+8. Overall air quality: Moderate - Need Ventilation
+9. Room needing ventilation: CUL_4&3 (2578ppm)
